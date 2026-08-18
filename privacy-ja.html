@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー | 施工前後</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1c1c1e; --bg:#ffffff; --muted:#6b6b70; --line:#dcdce0; --accent:#2f4858; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e8e8ea; --bg:#141416; --muted:#9a9aa0; --line:#33333a; --accent:#a8c0d0; } }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:0; background:var(--bg); color:var(--fg);
+         font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;
+         line-height:1.85; font-size:16px; }
+  main { max-width:44rem; margin:0 auto; padding:2.5rem 1.25rem 5rem; }
+  h1 { font-size:1.6rem; line-height:1.4; margin:0 0 .5rem; }
+  h2 { font-size:1.12rem; margin:2.6rem 0 .7rem; padding-top:1.2rem; border-top:1px solid var(--line); }
+  h3 { font-size:1rem; margin:1.6rem 0 .4rem; color:var(--accent); }
+  p, li, td, th { font-size:1rem; }
+  ul, ol { padding-left:1.4em; }
+  li { margin:.4em 0; }
+  .meta { color:var(--muted); font-size:.9rem; margin:0 0 2rem; }
+  .lead { background:color-mix(in srgb, var(--accent) 8%, transparent); border-left:3px solid var(--accent);
+          padding:1rem 1.1rem; border-radius:0 6px 6px 0; margin:1.5rem 0 0; }
+  .lead ul { margin:.5em 0; }
+  .nav { font-size:.9rem; margin-bottom:1.5rem; }
+  .nav a { color:var(--accent); }
+  .tablewrap { overflow-x:auto; margin:1rem 0; }
+  table { border-collapse:collapse; width:100%; min-width:32rem; font-size:.94rem; }
+  th, td { border:1px solid var(--line); padding:.5rem .65rem; text-align:left; vertical-align:top; }
+  th { background:color-mix(in srgb, var(--fg) 6%, transparent); font-weight:600; }
+  footer { margin-top:3.5rem; padding-top:1.2rem; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+
+<p class="nav"><a href="./privacy-en.html">English</a> ・ <a href="./terms-ja.html">利用規約</a></p>
+
+<h1>施工前後 プライバシーポリシー</h1>
+<p class="meta">
+発効日：2026年8月18日<br>
+最終更新日：2026年8月18日<br>
+運営者：佐藤祐也（個人）<br>
+対象：iOS アプリ「施工前後」（Before &amp; After。App ID: <code>com.yuya.beforeafter</code>）
+</p>
+
+<div class="lead">
+<p><strong>要点</strong></p>
+<ul>
+<li>お客さまの写真は、端末の中だけで処理されます。<strong>開発者は写真を受け取りません。</strong>見ることも、取り出すこともできません。</li>
+<li>開発者が運営するサーバーはありません。アカウント登録も不要です。</li>
+<li>広告、分析ツール、クラッシュ解析ツール、外部の AI サービスなど、<strong>第三者の SDK は一切組み込んでいません。</strong></li>
+<li>ただし、アプリ内課金のため、アプリは Apple の App Store と通信します。また Apple は、アプリの配信と課金にともなって独自に情報を取得します。開発者が受け取れるのは、個人を特定できない集計データだけです。</li>
+</ul>
+</div>
+
+<h2>1. このポリシーについて</h2>
+<p>本ポリシーは、本アプリにおける情報の取り扱いを説明するものです。本アプリのご利用条件については、<a href="./terms-ja.html">利用規約</a>もあわせてご覧ください。</p>
+<p>App Store の「App のプライバシー」欄では、本アプリを「データを収集しません」として申告しています。これは<strong>開発者がお客さまのデータを収集しないという意味</strong>であり、Apple がアプリの配信・課金・不正防止のために取得する情報（第5章）は、これに含まれません。</p>
+
+<h2>2. 写真の取り扱い</h2>
+<p>本アプリの中心となる情報は、お客さまが選ぶ写真です。取り扱いは次のとおりです。</p>
+<ol>
+<li><strong>選択</strong>：写真の選択は、iOS 標準の写真ピッカーで行います。これは本アプリとは別のプロセスで動く OS の機能です。そのため、<strong>本アプリは写真ライブラリ全体を読み取る許可を求めていません。</strong>本アプリが受け取るのは、お客さまがその場で選んだ2枚の画像データだけです。</li>
+<li><strong>読み込み</strong>：選ばれた写真は、読み込み時に長辺 4096 ピクセル以下へ縮小され、端末のメモリ上でのみ保持されます。<strong>アプリの内部に保存することはありません。</strong>アプリを終了すると失われます。</li>
+<li><strong>合成</strong>：2枚を並べた比較画像の作成は、すべて端末の中で行われます。この処理に通信は使いません。作成される画像は長辺 2048 ピクセルの JPEG（品質 0.9）です。</li>
+<li><strong>Exif 情報</strong>：作成した画像には、元の写真が持っていた Exif 情報（撮影日時、位置情報、カメラ機種など）は引き継がれません。</li>
+<li><strong>保存</strong>：「写真に保存」を押したときにかぎり、作成した画像が端末の写真ライブラリに追加されます。保存先は端末の写真ライブラリのみです。</li>
+<li><strong>共有</strong>：「共有」を押すと、同じ画像が端末内の一時領域（OS が管理する temporary directory）に書き出され、iOS 標準の共有シートに渡されます。この一時ファイルは端末の中にあり、本アプリを削除すると消えます。<strong>共有先として選ばれたアプリやサービス（メール、メッセージ、クラウドストレージなど）での取り扱いは、それぞれの提供者のプライバシーポリシーに従います。</strong></li>
+</ol>
+<p>以上のいずれの段階でも、写真および作成した画像が開発者または第三者のサーバーへ送信されることはありません。</p>
+
+<h2>3. 端末の権限</h2>
+
+<h3>本アプリが求める権限</h3>
+<div class="tablewrap">
+<table>
+<thead><tr><th>権限</th><th>アプリ内の説明文</th><th>求めるタイミングと範囲</th></tr></thead>
+<tbody>
+<tr>
+<td>写真への追加<br>（追加専用）</td>
+<td>「作成した比較画像を写真に保存するために使用します。」</td>
+<td>「写真に保存」を初めて押したときにのみ求めます。<strong>追加専用（add-only）</strong>の権限で、写真ライブラリの読み取りは含みません。</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>この権限を許可しない場合でも、写真の選択、合成、共有はご利用いただけます（写真ライブラリへの保存だけができません）。</p>
+
+<h3>本アプリが求めない権限</h3>
+<p>本アプリは、次の権限をいずれも要求しません。要求するためのコードも含んでいません。</p>
+<p>カメラ／写真ライブラリの読み取り／マイク／音声認識／位置情報／連絡先／カレンダー／リマインダー／Bluetooth／モーション・フィットネス／ヘルスケア／Face ID／トラッキング（App Tracking Transparency）／ローカルネットワーク／プッシュ通知</p>
+<p>本アプリは広告識別子（IDFA）を利用しないため、トラッキングの許可を求めるダイアログは表示されません。</p>
+
+<h3>権限の変更方法</h3>
+<p>iOS の「設定」＞「プライバシーとセキュリティ」＞「写真」＞「施工前後」から、いつでも変更・取り消しができます。</p>
+
+<h2>4. 端末に保存される情報</h2>
+<p>本アプリは、次の設定を端末内（<code>UserDefaults</code>）に保存します。写真そのものは保存しません。</p>
+<div class="tablewrap">
+<table>
+<thead><tr><th>保存するもの</th><th>目的</th></tr></thead>
+<tbody>
+<tr><td>写真の並べ方（左右／上下）</td><td rowspan="4">次回起動時に前回と同じ設定で作業を始められるようにするため</td></tr>
+<tr><td>出来上がりの比率</td></tr>
+<tr><td>画像に入れる文字の種類・位置・帯の有無</td></tr>
+<tr><td>自由入力のラベル文字（各最大12文字）</td></tr>
+<tr><td>保存に成功した回数</td><td>App Store のレビュー依頼を、ある程度お使いいただいた後にのみ表示するため</td></tr>
+<tr><td>レビュー依頼を出したアプリのバージョン</td><td>同じバージョンで繰り返しレビュー依頼を表示しないため</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>これらはすべて端末の中にとどまり、外部へ送信されません。氏名、メールアドレス、電話番号、端末 ID など、お客さまを特定できる情報は含みません。</li>
+<li>ただし、<strong>自由入力のラベルはお客さまが入力した文字がそのまま端末内に残ります。</strong>個人名や現場名などを入力された場合、その文字列は端末内に保持されます。設定画面で別の文字に書き換えることで消せます。</li>
+<li><strong>削除方法</strong>：本アプリを端末から削除すると、これらの設定はすべて消去されます。なお、iCloud バックアップに本アプリのデータが含まれている場合、バックアップから復元すると設定が戻ることがあります。</li>
+<li>本アプリは iCloud Drive、CloudKit、App Groups、共有の UserDefaults、Keychain、Core Data、SwiftData、外部データベースのいずれも使用していません。</li>
+</ul>
+
+<h2>5. アプリ内課金と Apple</h2>
+<ol>
+<li>アプリ内課金「透かしを消す」の購入、購入の復元、および商品情報（名称・価格）の取得のとき、本アプリは Apple の StoreKit を通じて App Store と通信します。<strong>これが本アプリの行う唯一の通信です。</strong></li>
+<li>決済は Apple が行います。開発者は、クレジットカード番号その他の決済情報、Apple Account、氏名、メールアドレスを受け取りません。本アプリが端末内で確認するのは「この商品が購入済みかどうか」だけです。</li>
+<li>Apple は、App Store の提供、課金、不正利用の防止のために、独自に情報を取得します。これは<a href="https://www.apple.com/legal/privacy/jp/">Apple のプライバシーポリシー</a>に従います。開発者はこの処理の内容を決めることができません。</li>
+<li>開発者が App Store Connect で確認できるのは、販売数、ダウンロード数、クラッシュ数などの<strong>集計されたデータ</strong>です。個々のお客さまを特定することはできません。</li>
+<li>お客さまが iOS の「iPhone 解析を共有」をオンにしている場合、クラッシュログや使用状況が Apple へ送信され、開発者は個人を特定できない形でこれを閲覧できることがあります。これは iOS の「設定」＞「プライバシーとセキュリティ」＞「解析および改善」からオフにできます。</li>
+<li>設定画面の「App Store でレビューを書く」を押すと、App Store が開きます。開発者は、どなたがどのレビューを書いたかを、レビューに表示される情報以上に知ることはできません。</li>
+</ol>
+
+<h2>6. 使用していないもの</h2>
+<p>本アプリには、次のいずれも組み込まれていません（Swift Package、CocoaPods、xcframework を含め、第三者製のライブラリを一つも使用していません。使用しているのは Apple 標準のフレームワークのみです）。</p>
+<ul>
+<li>広告および広告 SDK（Google AdMob、Meta SDK など）、広告識別子（IDFA）、行動ターゲティング広告</li>
+<li>アクセス解析・利用状況分析の SDK（Firebase Analytics、Google Analytics、Mixpanel、Amplitude など）</li>
+<li>クラッシュレポートの SDK（Firebase Crashlytics、Sentry など）</li>
+<li>広告効果測定・アトリビューションの SDK（AppsFlyer、Adjust など）</li>
+<li>課金管理サービス（RevenueCat など）　※課金は Apple 標準の StoreKit のみで実装しています</li>
+<li>プッシュ通知サービス（OneSignal など）</li>
+<li>外部の AI・OCR・音声認識サービス（OpenAI、Anthropic、Google Cloud、ML Kit など）</li>
+<li>開発者が運営するサーバー、API、データベース（Firebase、Supabase、AWS、Google Cloud、Cloudflare などを含む）</li>
+<li>WebView、Cookie およびこれに類する技術</li>
+<li>アカウント登録・ログイン機能、ユーザー同士の交流・投稿機能</li>
+</ul>
+
+<h2>7. お問い合わせでいただいた情報</h2>
+<p>本アプリの中に問い合わせ機能はありませんが、下記のメールアドレスへご連絡いただいた場合、開発者は個人情報を受け取ることになります。</p>
+<div class="tablewrap">
+<table>
+<thead><tr><th>項目</th><th>内容</th></tr></thead>
+<tbody>
+<tr><td>取得する情報</td><td>メールアドレス、お名前（お知らせいただいた場合）、お問い合わせの内容、および添付いただいた資料</td></tr>
+<tr><td>取得方法</td><td>お客さまからの任意のご連絡（メール）</td></tr>
+<tr><td>利用目的</td><td>お問い合わせへの回答、不具合の調査・修正、本アプリの品質改善、および必要な範囲での記録</td></tr>
+<tr><td>第三者提供</td><td>法令に基づく場合を除き、第三者へ提供しません。販売もしません。</td></tr>
+<tr><td>保存期間</td><td>お問い合わせへの対応が終わり、保管の必要がなくなった時点で削除します。不具合の再発防止のために記録が必要な場合は、お客さまを特定できない形にしたうえで残すことがあります。</td></tr>
+<tr><td>保管場所</td><td>お問い合わせ用のメールには Google LLC（米国）が提供する Gmail を利用しています。そのため、メールの内容は同社が管理するサーバーに保管されます。取り扱いについては <a href="https://policies.google.com/privacy">Google のプライバシーポリシー</a>をご覧ください。</td></tr>
+</tbody>
+</table>
+</div>
+<p>いただいた情報について、開示、訂正、追加、削除、利用の停止をご希望の場合は、同じメールアドレスへご連絡ください。ご本人であることを確認できた場合、法令に従って対応します。</p>
+
+<h2>8. 安全管理のための措置</h2>
+<ul>
+<li><strong>そもそも集めない設計</strong>：写真および作成した画像は端末内でのみ扱い、外部へ送信しません。開発者が保有しないことが、最も確実な保護であると考えています。</li>
+<li><strong>権限を最小限にする</strong>：写真ライブラリについては、読み取りではなく追加専用の権限のみを求めています。</li>
+<li><strong>OS による保護</strong>：端末内のデータは、iOS のアプリごとのサンドボックス、および端末の暗号化（パスコードを設定している場合）によって保護されます。</li>
+<li><strong>通信の暗号化</strong>：App Store との通信は、Apple の StoreKit により暗号化されます。</li>
+<li><strong>問い合わせ情報の管理</strong>：お問い合わせのメールは、対応に必要な範囲でのみ取り扱います。</li>
+</ul>
+<p>ただし、インターネットを通じた通信および電子的な保存方法に、完全に安全といえるものはありません。<strong>開発者は、完全な安全性を保証するものではありません。</strong></p>
+
+<h2>9. 国外への移転について</h2>
+<ul>
+<li>お客さまの<strong>写真および作成した画像は、いずれの国へも送信されません。</strong></li>
+<li>App Store の運営および課金に関する情報は、Apple Inc.（米国）およびその関連会社が取り扱います。日本のお客さまについては、iTunes 株式会社（東京都港区）が契約当事者・販売者となります。</li>
+<li>お問い合わせのメールは、Google LLC（米国）が提供するサービスに保管されます。</li>
+</ul>
+
+<h2>10. 欧州経済領域（EEA）・英国・スイスにお住まいの方へ</h2>
+<p>GDPR および英国データ保護法制が適用される場合、次のとおりです。</p>
+<ul>
+<li><strong>管理者（controller）</strong>：佐藤祐也（連絡先は第14章）</li>
+<li><strong>処理する個人データ</strong>：お問い合わせのメールに含まれる情報のみです。<strong>本アプリ自体は、開発者に対して個人データを送信しません。</strong></li>
+<li><strong>処理の法的根拠</strong>：お問い合わせへの対応は、GDPR 第6条1項(b)（お客さまの求めに応じて行う措置）および同項(f)（お問い合わせに回答するという正当な利益）に基づきます。</li>
+<li><strong>保存期間</strong>：対応終了後、保管の必要がなくなり次第、削除します。</li>
+<li><strong>お客さまの権利</strong>：ご自身の個人データについて、アクセス、訂正、削除、処理の制限、処理への異議、データポータビリティを求める権利があります。行使をご希望の場合は第14章の連絡先へご連絡ください。</li>
+<li><strong>苦情申立て</strong>：お住まいの国の監督機関へ苦情を申し立てる権利があります。</li>
+<li><strong>米国への移転</strong>：お問い合わせのメールは Google のサービスを通じて米国へ移転されます。この移転については、Google が提供する移転の仕組み（標準契約条項等）が適用されます。</li>
+<li><strong>EU 域内代理人</strong>：開発者は EU 域内に拠点を持たず、EEA の個人データを大規模または継続的に処理していないため、GDPR 第27条2項(a)の例外に該当すると考え、代理人を選任していません。</li>
+</ul>
+
+<h2>11. 米国にお住まいの方へ</h2>
+<ul>
+<li>開発者は、個人情報を<strong>販売（sell）せず、行動ターゲティング広告のために共有（share）しません。</strong>本アプリに広告は一切ありません。</li>
+<li>本アプリから開発者へ送信される個人情報はありません。開発者が受け取るのは、お問い合わせでいただいた情報のみです。</li>
+<li>お問い合わせでいただいた情報について、開示、削除、訂正を求める権利があります。第14章の連絡先へご連絡ください。権利を行使されたことを理由に、不利益な取り扱いをすることはありません。</li>
+</ul>
+
+<h2>12. お子さまについて</h2>
+<ul>
+<li>本アプリは、施工・リフォーム等に携わる事業者の実務利用を想定しており、<strong>お子さま向けのアプリではありません。</strong>App Store の Kids Category にも登録していません。</li>
+<li>本アプリは年齢に関する情報を取得しません。また、お子さまを対象とした広告や行動追跡も行いません。</li>
+<li>開発者は、13歳未満（EEA 各国では16歳未満など、各国の定める年齢未満）のお子さまから、意図的に個人情報を取得することはありません。保護者の方が、お子さまから当該情報を提供されたとお考えの場合は、第14章の連絡先へご連絡ください。確認のうえ削除します。</li>
+</ul>
+
+<h2>13. ポリシーの変更</h2>
+<ol>
+<li>法令の改正、本アプリの機能変更等にともない、本ポリシーを変更することがあります。</li>
+<li>変更後のポリシーは、本ページに掲載した時点から適用されます。ページ上部の「最終更新日」で、最新かどうかをご確認いただけます。</li>
+<li>取得する情報の種類、利用目的、外部への送信の有無に関する重要な変更を行う場合は、変更内容と適用開始日を本ページに掲示し、アプリの更新情報でもお知らせするよう努めます。</li>
+</ol>
+
+<h2>14. お問い合わせ先</h2>
+<p>本ポリシー、個人情報の取り扱い、データの削除のご依頼については、下記までご連絡ください。</p>
+<ul>
+<li>運営者：佐藤祐也（個人）</li>
+<li>アプリ名：施工前後（Before &amp; After）／ App ID: <code>com.yuya.beforeafter</code></li>
+<li>メール：<a href="mailto:yuya.sato1986@gmail.com">yuya.sato1986@gmail.com</a></li>
+</ul>
+<p>個人事業として運営しているため、住所および電話番号は公開していません。法令に基づき開示が必要な場合は、上記メールアドレスへご連絡ください。</p>
+
+<footer>
+<p>施工前後 プライバシーポリシー ／ 発効日 2026年8月18日</p>
+</footer>
+
+</main>
+</body>
+</html>
